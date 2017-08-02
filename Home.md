@@ -1,0 +1,1 @@
+This wiki is automatically generated to create recipe references.
