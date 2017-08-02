@@ -1,3 +1,0 @@
-{{item | itemname="Skillet"}}
-
-Did it load?

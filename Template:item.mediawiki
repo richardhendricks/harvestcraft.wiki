@@ -1,2 +1,0 @@
-This is an item template. Your item is {{{item}}}.
-
