@@ -1,0 +1,4 @@
+This is a skillet recipe.
+
+{{recipe | recipename="Skillet"}}
+
